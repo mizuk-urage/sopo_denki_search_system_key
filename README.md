@@ -1,0 +1,1 @@
+# sopo_denki_search_system_key
